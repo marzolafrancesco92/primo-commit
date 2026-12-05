@@ -30,6 +30,8 @@ export const POST: APIRoute = async ({ request }) => {
     const projectType =
       formData.get('project_type')?.toString() || '';
     const message = formData.get('message')?.toString() || '';
+    const lang = formData.get('lang')?.toString() || 'it';
+    const prefix = lang === 'en' ? '/en/' : lang === 'bg' ? '/bg/' : '/';
 
     if (!email) {
       return new Response(
@@ -107,7 +109,7 @@ export const POST: APIRoute = async ({ request }) => {
     return new Response(null, {
       status: 302,
       headers: {
-        Location: '/?inviato=1#contatti',
+        Location: prefix + '?inviato=1#contatti',
       },
     });
   } catch (error) {

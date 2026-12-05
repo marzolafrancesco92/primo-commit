@@ -26,6 +26,7 @@ const FIELDS_BY_TYPE: Record<string, string[]> = {
   project: ['title', 'synopsis'],
   track: ['title', 'mood', 'instrumentation'],
   award: ['name', 'subtitle'],
+  siteSettings: ['aboutHeading', 'aboutHeadingAccent', 'aboutBody', 'quote', 'videoTitle'],
 };
 
 function errorResponse(step: string, error: any, status = 500) {
