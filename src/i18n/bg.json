@@ -1,6 +1,6 @@
 {
   "meta.title": "Francesco Marzola — композитор за филми и игри",
-  "meta.description": "Francesco Marzola, италиански композитор на оригинална музика за кино и видеоигри. Чуйте музиката, разгледайте проектите и нека поговорим за вашата история.",
+  "meta.description": "Италиански композитор под 35 години, живеещ в България: музика за кино и видеоигри. Номиниран на Krakow Film Music Festival 2024, избран за Discovery Campus на PÖFF 2026.",
   "meta.jobTitle": "Композитор за кино и видеоигри",
   "nav.label": "Основна навигация",
   "nav.music": "Музика",
@@ -83,5 +83,10 @@
   "thanks.text": "Получих вашето запитване и ще ви пиша на посочения от вас адрес.",
   "thanks.again": "Изпратете ново съобщение",
   "footer.tagline": "Композитор за кино и игри.",
-  "footer.rights": "© 2026 Francesco Marzola"
+  "footer.rights": "© 2026 Francesco Marzola",
+  "details.button": "Повече подробности",
+  "details.profile": "Италиански композитор под 35 години, живеещ в България, специализиран в оригинална музика за кино и видеоигри. Портфолио: {features} пълнометражни и {shorts} късометражни филма.",
+  "details.krakow": "Krakow Film Music Festival 2024 — Young Talent Award: номиниран сред 12-те най-добри млади композитори под 35 години (председател на журито Мириъм Кътлър).",
+  "details.poff": "Tallinn Black Nights Film Festival (PÖFF) 2026 — избран за Discovery Campus (председател на журито Мартин Фипс).",
+  "details.isfmf": "International Sound & Film Music Festival (ISFMF) — 3 номинации за най-добър саундтрак."
 }

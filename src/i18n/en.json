@@ -1,6 +1,6 @@
 {
   "meta.title": "Francesco Marzola — Composer for Film & Games",
-  "meta.description": "Francesco Marzola, Italian composer of original music for film and video games. Listen to the tracks, explore the projects and let's talk about your story.",
+  "meta.description": "Italian composer under 35, based in Bulgaria: music for film and video games. Nominated at the Krakow Film Music Festival 2024, selected for the PÖFF Discovery Campus 2026.",
   "meta.jobTitle": "Composer for film and video games",
   "nav.label": "Main navigation",
   "nav.music": "Music",
@@ -83,5 +83,10 @@
   "thanks.text": "I've received your request and will write back to the address you gave me.",
   "thanks.again": "Send another message",
   "footer.tagline": "Composer for film & games.",
-  "footer.rights": "© 2026 Francesco Marzola"
+  "footer.rights": "© 2026 Francesco Marzola",
+  "details.button": "More details",
+  "details.profile": "Italian composer under 35, based in Bulgaria, specializing in original music for film and video games. Portfolio: {features} feature films and {shorts} short films.",
+  "details.krakow": "Krakow Film Music Festival 2024 — Young Talent Award: nominated among the 12 best emerging composers under 35 (jury president Miriam Cutler).",
+  "details.poff": "Tallinn Black Nights Film Festival (PÖFF) 2026 — selected for the Discovery Campus (jury president Martin Phipps).",
+  "details.isfmf": "International Sound & Film Music Festival (ISFMF) — 3 nominations for best soundtrack."
 }

@@ -147,6 +147,9 @@ const viewProjects = projects.map((p) => {
   };
 });
 
+const featureCount = projects.filter((p) => p.type === 'Lungometraggio').length;
+const shortCount = projects.filter((p) => p.type === 'Cortometraggio').length;
+
 const viewAwards = awards.map((a) => ({ ...a, nameL: loc(a, 'name'), subtitleL: loc(a, 'subtitle') }));
 
 // Per il lettore (passati al JavaScript del browser): solo i campi che servono
@@ -221,6 +224,13 @@ const jsonLd = {
   description: t('meta.description'),
   nationality: { '@type': 'Country', name: 'Italy' },
   inLanguage: lang,
+  homeLocation: { '@type': 'Country', name: 'Bulgaria' },
+  knowsAbout: ['film music', 'video game music', 'orchestral composition', 'sound design'],
+  award: [
+    'Krakow Film Music Festival 2024 — Young Talent Award nominee (12 best emerging composers under 35)',
+    'Tallinn Black Nights Film Festival (PÖFF) 2026 — Discovery Campus selection',
+    'International Sound & Film Music Festival — 3 nominations for best soundtrack',
+  ],
   sameAs: socials.map((s) => s[1]),
 };
 ---
@@ -435,6 +445,17 @@ const jsonLd = {
             <p class="eyebrow">{t('about.eyebrow')}</p>
             <h2>{about.heading}<br /><em>{about.accent}</em></h2>
             <p>{about.body}</p>
+            <details class="more">
+              <summary><span>{t('details.button')}</span><i aria-hidden="true"></i></summary>
+              <div class="more__body">
+                <p>{t('details.profile', { features: featureCount, shorts: shortCount })}</p>
+                <ul>
+                  <li>{t('details.krakow')}</li>
+                  <li>{t('details.poff')}</li>
+                  <li>{t('details.isfmf')}</li>
+                </ul>
+              </div>
+            </details>
             <blockquote>
               {about.quote}
               <span>— {about.quoteAuthor}</span>
@@ -1264,6 +1285,21 @@ const jsonLd = {
       @media (max-width: 560px) {
         .brand__name { display: none; }
       }
+
+
+      /* ---- Ulteriori dettagli (Chi sono) ---- */
+      .more { margin-top: 24px; max-width: 58ch; }
+      .more summary { list-style: none; display: inline-flex; align-items: center; gap: 12px; cursor: pointer; padding: 10px 18px; border: 1px solid rgba(236, 244, 238, .25); border-radius: 999px; font: 700 11px Raleway, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #dfeae2; transition: border-color .2s ease, color .2s ease; }
+      .more summary::-webkit-details-marker { display: none; }
+      .more summary:hover { border-color: var(--accent); color: var(--accent); }
+      .more summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+      .more summary i { position: relative; width: 10px; height: 10px; }
+      .more summary i::before, .more summary i::after { content: ''; position: absolute; left: 0; right: 0; top: 4px; height: 1.5px; background: currentColor; transition: transform .2s ease; }
+      .more summary i::after { transform: rotate(90deg); }
+      .more[open] summary i::after { transform: rotate(0); }
+      .more__body { margin-top: 18px; padding-left: 16px; border-left: 1px solid rgba(235, 245, 238, .18); color: #bac7bf; font-size: 14px; }
+      .more__body p { margin: 0 0 12px; }
+      .more__body ul { margin: 0; padding-left: 18px; display: grid; gap: 8px; }
 
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
